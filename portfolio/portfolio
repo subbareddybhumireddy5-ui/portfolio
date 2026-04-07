@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Subbareddy | Portfolio</title>
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: black;
+  color: white;
+}
+
+header {
+  text-align: center;
+  padding: 40px;
+  background: linear-gradient(to right, #000000, #1a0000);
+}
+
+h1 {
+  font-size: 3rem;
+  color: crimson;
+}
+
+section {
+  padding: 40px;
+}
+
+.card {
+  background: #111;
+  padding: 20px;
+  border-radius: 10px;
+  margin: 15px 0;
+  box-shadow: 0 0 10px crimson;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #1a0000;
+}
+
+.btn {
+  padding: 10px 20px;
+  background: crimson;
+  border: none;
+  color: white;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Subbareddy Bhumireddy</h1>
+  <p>Aspiring Software Developer</p>
+</header>
+
+<section>
+  <h2>About Me</h2>
+  <div class="card">
+    <p>B.Tech Computer Science student passionate about web development and problem solving.</p>
+  </div>
+
+  <h2>Skills</h2>
+  <div class="card">
+    <p>HTML, CSS, JavaScript, Java, Python</p>
+  </div>
+
+  <h2>Education</h2>
+  <div class="card">
+    <p>B.Tech - 9.1 CGPA</p>
+  </div>
+
+  <h2>Projects</h2>
+  <div class="card">
+    <p>Coming Soon...</p>
+  </div>
+
+  <h2>Contact</h2>
+  <div class="card">
+    <p>Email: subbareddybhumireddy5@gmail.com</p>
+  </div>
+</section>
+
+<footer>
+  <p>"Wake up to reality..."</p>
+</footer>
+
+</body>
+</html>
